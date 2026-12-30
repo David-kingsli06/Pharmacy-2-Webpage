@@ -73,8 +73,8 @@ export function Hero() {
           {/* Product panel */}
           <div className="relative min-h-[420px] bg-[#f6f6f6] lg:min-h-0">
             <Image
-              src="/images/hero-panel.webp"
-              alt="Ojasva Calm Immunity supplement bottle with fresh green tea leaves"
+              src="/images/hero-panel-a.webp"
+              alt="Amrita Calm Immunity supplement bottle with fresh green tea leaves"
               width={1290}
               height={1317}
               priority

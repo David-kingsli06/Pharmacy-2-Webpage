@@ -35,10 +35,10 @@ const FOCUSABLE = 'a[href], button:not([disabled]), input, [tabindex]:not([tabin
 
 export function Logo({ light = false }: { light?: boolean }) {
   return (
-    <a href="#top" aria-label="Ojasva, home" className="inline-flex items-center gap-1.5">
+    <a href="#top" aria-label="Amrita, home" className="inline-flex items-center gap-1.5">
       <Leaf className="h-[22px] w-[22px]" />
       <span className={`text-[26px] font-medium leading-none tracking-[-0.05em] ${light ? "text-white" : "text-ink"}`}>
-        ojasva
+        amrita
       </span>
     </a>
   );

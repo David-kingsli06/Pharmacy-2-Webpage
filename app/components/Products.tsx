@@ -29,7 +29,7 @@ const PRODUCTS: Product[] = [
     price: 1499,
     desc: "A probiotic blend that supports the gut-immune axis, where most immune activity starts.",
     tags: ["50B CFU", "Inulin", "Vitamin D3"],
-    img: "/images/prod-probio.jpg",
+    img: "/images/prod-probio-v2.jpg",
     alt: "Navy ProBio Shield supplement bottle with a silver cap",
     benefit: "Daily immune defense",
     ingredient: "Probiotic",
@@ -43,7 +43,7 @@ const PRODUCTS: Product[] = [
     price: 1299,
     desc: "Vitamin C with zinc to support immune cells through demanding, stressful weeks.",
     tags: ["Vitamin C", "1000 IU", "Vitamin D3"],
-    img: "/images/prod-citrus.jpg",
+    img: "/images/prod-citrus-v2.jpg",
     alt: "Deep red Citrus Guard supplement bottle with a silver cap",
     benefit: "Stress-linked immunity",
     ingredient: "Vitamin C",
@@ -57,7 +57,7 @@ const PRODUCTS: Product[] = [
     price: 1699,
     desc: "Ashwagandha with zinc and vitamin D3 to support calm energy and gut-immune balance.",
     tags: ["Ashwagandha", "Zinc", "Vitamin D3"],
-    img: "/images/prod-adapt.jpg",
+    img: "/images/prod-adapt-v2.jpg",
     alt: "Brown Adaptogen and Mineral Blend supplement bottle with a silver cap",
     benefit: "Gut & microbiome",
     ingredient: "Ashwagandha",
@@ -71,7 +71,7 @@ const PRODUCTS: Product[] = [
     price: 1399,
     desc: "Purified fish oil rich in EPA and DHA to support cells and everyday heart wellness.",
     tags: ["600 mg EPA", "400 mg DHA"],
-    img: "/images/prod-omega.jpg",
+    img: "/images/prod-omega-v2.jpg",
     alt: "Black Omega 3 Premium supplement bottle with a silver cap",
     benefit: "Antioxidant support",
     ingredient: "Omega-3",
@@ -185,7 +185,7 @@ export function Products() {
             <span aria-hidden="true" className="ml-1 inline-block h-3 w-3 rounded-full bg-forest/80" />
           </p>
           <h2 className="mt-3 text-[clamp(40px,6.8vw,100px)] font-normal leading-[1] tracking-[-0.06em] text-ink">
-            Ojasva’s Supplements
+            Amrita’s Supplements
           </h2>
         </Reveal>
 

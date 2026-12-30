@@ -13,8 +13,8 @@ export function Intro() {
             <span>A modern</span>
             <figure className="relative flex shrink-0 flex-col">
               <Image
-                src="/images/mini-bottle-cut.webp"
-                alt="Ojasva Calm Immunity bottle"
+                src="/images/mini-bottle-cut2.webp"
+                alt="Amrita Calm Immunity bottle"
                 width={280}
                 height={472}
                 sizes="(min-width: 1024px) 150px, 100px"
@@ -33,7 +33,7 @@ export function Intro() {
           aria-hidden="true"
           className="pointer-events-none -mb-[1.6vw] mt-14 flex h-[11vw] select-none justify-end overflow-hidden sm:mt-12 lg:-mt-[1.5vw]"
         >
-          <p className="pr-[0.5vw] text-[clamp(84px,14.2vw,205px)] font-normal leading-[0.9] tracking-[-0.075em] text-ink">ojasva</p>
+          <p className="pr-[0.5vw] text-[clamp(84px,14.2vw,205px)] font-normal leading-[0.9] tracking-[-0.075em] text-ink">amrita</p>
         </div>
       </div>
     </section>

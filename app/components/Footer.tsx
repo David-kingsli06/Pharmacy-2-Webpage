@@ -88,7 +88,7 @@ export function Footer() {
         <p className="mt-5 max-w-[760px] text-[11px] leading-relaxed text-white/70">
           These statements have not been evaluated by the FSSAI. Our products are not intended to diagnose, treat, cure or
           prevent any disease. Demo page: licence number, prices, reviews and contact details are placeholders. Made in
-          Kanpur, Uttar Pradesh, India. © Ojasva
+          Kanpur, Uttar Pradesh, India. © Amrita
         </p>
       </div>
     </footer>

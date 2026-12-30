@@ -33,7 +33,7 @@ export function Trusted() {
               <div className="relative aspect-[783/618] overflow-hidden rounded-2xl bg-[#f1f1f0]">
                 <Image
                   src="/images/rev-adapt.jpg"
-                  alt="A hand holding an Ojasva Adaptogen and Mineral Blend bottle"
+                  alt="A hand holding an Amrita Adaptogen and Mineral Blend bottle"
                   fill
                   sizes="(min-width: 1024px) 30vw, 100vw"
                   className="object-cover"
@@ -72,7 +72,7 @@ export function Trusted() {
               <div className="relative aspect-[783/504] overflow-hidden rounded-2xl bg-[#f1f1f0]">
                 <Image
                   src="/images/rev-hands.jpg"
-                  alt="Hands pouring an Ojasva capsule from a brown bottle into a palm"
+                  alt="Hands pouring an Amrita capsule from a brown bottle into a palm"
                   fill
                   sizes="(min-width: 1024px) 30vw, 100vw"
                   className="object-cover"

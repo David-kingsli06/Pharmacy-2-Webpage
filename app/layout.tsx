@@ -10,9 +10,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Ojasva — Natural Immune Defense Supplements",
+  title: "Amrita — Natural Immune Defense Supplements",
   description:
-    "Ojasva makes precision immune supplements with bioavailable ingredients, made and shipped from Kanpur, Uttar Pradesh across India.",
+    "Amrita makes precision immune supplements with bioavailable ingredients, made and shipped from Kanpur, Uttar Pradesh across India.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -16,14 +16,14 @@ function Item({ children }: { children: React.ReactNode }) {
 
 const PHOTOS = [
   {
-    src: "/images/photo-jar-a.jpg",
-    alt: "A hand twisting the silver cap of an Ojasva Calm Immunity jar",
+    src: "/images/photo-jar-a-v2.jpg",
+    alt: "A hand twisting the silver cap of an Amrita Calm Immunity jar",
     t: "Absorption Defines Impact",
     d: "Bioavailable forms ensure nutrients reach cells effectively.",
   },
   {
-    src: "/images/photo-jar-b.jpg",
-    alt: "A hand holding an Ojasva jar while another drops a capsule in",
+    src: "/images/photo-jar-b-v2.jpg",
+    alt: "A hand holding an Amrita jar while another drops a capsule in",
     t: "Diets often fail needs.",
     d: "Soil depletion and processing lower essential micronutrients.",
   },

@@ -48,7 +48,7 @@ export function Bioavailable() {
 
             <div className="mx-auto mt-12 grid max-w-[1000px] gap-3 sm:grid-cols-2 sm:gap-4">
               {[
-                { src: "/images/caps-left.jpg", alt: "Five Ojasva capsules in blue, tan, orange, amber and green" },
+                { src: "/images/caps-left.jpg", alt: "Five Amrita capsules in blue, tan, orange, amber and green" },
                 { src: "/images/caps-right.jpg", alt: "Five clear capsules with probiotic, powder, oil and herb fills" },
               ].map((c) => (
                 <div key={c.src} className="relative aspect-[939/408] overflow-hidden rounded-2xl bg-white">
